@@ -10,3 +10,4 @@ cgpa = total_grade_points / num_subjects
 print ("\n--- Student Result ---")
 print ("Student Name:", name)
 print ("CGPA:" , round(cgpa, 2))
+print ("CGPA Calculator")
